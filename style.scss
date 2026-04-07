@@ -1,0 +1,344 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+header {
+    border: solid #bac1ca;
+    border-width: 1px;
+    width: 100%;
+    display: flex;
+    height: 12.5vh;
+    justify-content: space-between;
+    align-items: center;
+    font-family: "Poppins", sans-serif;
+
+
+    #divheader {
+        //  border: solid red;
+        width: 35vh;
+        height: 4rem;
+        display: flex;
+        font-size: 2.7vh;
+        align-items: center;
+        justify-content: space-evenly;
+    }
+
+    nav {
+        //  border: solid red;
+        height: 4.9rem;
+        width: 37%;
+        display: flex;
+        align-items: center;
+        font-size: 1.5rem;
+        justify-content: space-evenly;
+
+        a {
+            text-decoration: none;
+            color: #4B5563;
+
+        }
+
+        #btnhead {
+            height: 100%;
+            width: 14rem;
+            font-size: 1.5rem;
+            border: none;
+            border-radius: 8px;
+            background-color: #21C05C;
+            color: #fff;
+
+        }
+    }
+}
+
+#primeira_section_main {
+    //  border: solid red;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 40vw;
+    width: 100%;
+
+    #segunda_section {
+        // border:solid red;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        font-family: "Poppins", sans-serif;
+        height: 85%;
+        width: 59%;
+
+        h1 {
+            font-size: 5.9rem;
+        }
+
+        p {
+            font-size: 1.9rem;
+            color: #586374;
+            width: 94%;
+            // border: solid red;
+        }
+
+        #div_dos_botao {
+
+            //  border: solid blue;
+            width: 55%;
+            height: 15%;
+            display: flex;
+            justify-content: space-between;
+
+            .btn1 {
+                border: none;
+
+                border-radius: 7px;
+                height: 5rem;
+                width: 25vh;
+                background-color: #21C05C;
+                color: #fff;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 1.4rem;
+                cursor: pointer;
+
+
+
+            }
+
+            .imagem_do_btn {
+                margin-left: 1rem;
+            }
+
+            .btn2 {
+                border-radius: 7px;
+                height: 5rem;
+                border: solid #2563EB;
+                border-width: 1px;
+                width: 25vh;
+                background-color: #fff;
+                color: #2563EB;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 1.4rem;
+                cursor: pointer;
+
+            }
+
+        }
+
+
+    }
+
+    .img_da_section1 {
+        //  border: solid red;
+        height: 90%;
+    }
+}
+
+#segunda_section_main {
+    padding-top: 5vh;
+    // border: solid red;
+    height: 12.5vw;
+    background-color: #F3F5F8;
+    display: flex;
+    justify-content: space-around;
+    font-family: "Poppins", sans-serif;
+
+    .doaçoes {
+        // border: solid rgb(0, 238, 255);
+        width: 20%;
+        height: 70%;
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        justify-content: center;
+
+        .h2_das_doaçoes {
+            color: #21C05C;
+            font-size: 3.5rem;
+            font-family: "Poppins", sans-serif;
+        }
+
+        .h3_das_doaçoes {
+            //  border: solid red;
+            color: #4B5563;
+            font-size: 1.5rem;
+            font-weight: 400;
+            font-family: "Poppins", sans-serif;
+
+        }
+    }
+}
+
+#terceira_section_main {
+    // border: solid red;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    height: 50vw;
+    font-family: "Poppins", sans-serif;
+
+    .tres_div {
+        // border: solid red;
+        height: 30%;
+        width: 50vw;
+        display: flex;
+        margin-left: 13.9vh;
+        flex-direction: column;
+        justify-content: space-between;
+
+
+        .h2_text {
+            font-size: 5rem;
+        }
+
+        .h3_text {
+            font-size: 2.5rem;
+            font-weight: 400;
+            color: #586374;
+        }
+    }
+
+    .box_dos_article {
+        display: flex;
+        justify-content: space-evenly;
+
+        .tres_article {
+            //  border: solid red;
+            border-radius: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            height: 20vw;
+            width: 40vw;
+            background-color: #F3F5F8;
+
+            .para_div {
+                //  border: solid #2563EB;
+                display: flex;
+                width: 60%;
+                justify-content: space-around;
+                align-items: center;
+
+
+                .doar {
+                    width: 9vh;
+                }
+
+                #h2_article {
+                    margin-right: 55px;
+                    font-weight: 400;
+                    font-size: 2.5rem;
+                    color: #16A34A;
+                }
+
+                #h2_article_1 {
+                    font-weight: 400;
+                    font-size: 2.5rem;
+                    color: #2563EB;
+                }
+
+            }
+
+            .p_article {
+                display: flex;
+                justify-content: space-evenly;
+                // border: solid green;
+                font-size: 1.3rem;
+                color: #586374;
+            }
+
+            ul {
+                //  border: solid red;
+                margin-left: 5vh;
+                font-size: 2vh;
+                font-weight: 690;
+            }
+
+        }
+    }
+}
+
+#quarta_section_main {
+    background-color: #F3F5F8;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  //  border: solid blue;
+    height: 35vw;
+
+    #title_dos_produtos {
+        // border: solid red;
+        height: 20%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        padding-left: 8%;
+
+        #categoria_h2 {
+            font-size: 2.5rem;
+            font-family: "Poppins", sans-serif;
+
+        }
+
+        #categoria_h3 {
+            font-size: 1.5rem;
+            font-weight: 500;
+            color: #586374;
+            font-family: "Inter", sans-serif;
+        }
+    }
+
+    #secao_produtos {
+      //  border: solid red;
+        height: 70%;
+        display: flex;
+        justify-content: space-around;
+
+        .produtos {
+            border: solid #16A34A;
+            background-color: #fff;
+            border-radius: 5.9px ;
+            display: flex;
+            align-items: center;
+            padding-bottom: 25px;
+            flex-direction: column;
+            justify-content: space-between;
+            text-align: center;
+            height: 45vh;
+            width: 30.5vh;
+
+            .img_produtos{
+                width: 100%;
+            }
+
+            .h3_produtos {
+                font-size: 1.5rem;
+                font-weight: 550;
+                font-family: "Inter", sans-serif;
+            }
+
+            .p_produtos {
+                font-family: "Inter", sans-serif;
+                color: #4B5563;
+                width: 27vh;
+            }
+
+            .bnt_produtos{
+                cursor: pointer;
+                border: none ;
+                border-radius: 6px;
+                color: #F3F5F8;
+                font-size: 0.9rem;
+                background-color: #16A34A;
+                height: 3.8vh;
+                width: 54%;
+                font-family: "Inter", sans-serif;
+            }
+        }
+    }
+}
